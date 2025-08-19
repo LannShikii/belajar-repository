@@ -1,0 +1,74 @@
+body {
+     font-family: Arial, sans-serif;
+     background-color: #47484a;
+     background-image: url("https://smktarunabhakti.net/wp-content/uploads/2023/11/20231002_141528-scaled.jpg");
+     background-size: 100%;
+     background-repeat: no-repeat;
+     margin: 0;
+     padding: 0;
+ }
+ .marquee {
+     font-family: cambria;
+     color: #000000;
+     border-bottom: 10px solid #ffffff00;
+     padding-bottom: 2px;
+     backdrop-filter: blur(100px);
+     
+ }
+ .container {
+     max-width: 700px;
+     margin: 30px auto;
+     padding: 20px;
+     background-color: #b1b1b175;
+     box-shadow: 50px rgba(37, 20, 20, 0.1);
+     border-radius: 8%;
+ }
+ 
+ h1 {
+     text-align: center;
+     color: #000000;
+     font-family: al;
+ }
+ 
+ img {
+     display: block;
+     margin: 0 auto 10px;
+     border-radius: 50%;
+     width: 120px;
+     height: 120px;
+     transition: filter 0.3s ease;
+     background-color: #fbfbfb;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA30KjfNL5dEs5UsdxPNA9k7Q3jM8B8gYX3g&s");
+     background-size: 100%;
+     background-repeat: no-repeat;
+ }
+ 
+ 
+ .hover-image:hover {
+     transform: scale(1.10);
+ }
+ 
+ .info h2 {
+     color: #000000;
+     border-bottom: 7px solid #00000092;
+     padding-bottom: 0px;
+     font-family: algerian;
+     text-align: center;
+ }
+ 
+ .info p, .info ul, .info ol {
+     margin: 20px ;
+     font-family: cambria;
+     color: #000000;
+ 
+ }
+ 
+ ul, ol {
+     padding-left: 20px;
+ }
+ 
+ footer {
+     color: white;
+     text-align: center;
+ 
+ }
